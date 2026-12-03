@@ -1,0 +1,38 @@
+{
+  "movie_name": "AVENGERS: DOOMSDAY",
+  "label": "bookings",
+  "experience": "ALL",
+  "format_keywords": [],
+  "target_dates": ["2026-12-21"],
+  "city": "Chennai",
+  "poll_seconds": 120,
+
+  "theatres": {
+    "INOX Marina Mall (OMR, Egattur)": ["marina mall"]
+  },
+
+  "pvr": {
+    "enabled": true,
+    "mid": "35312",
+    "lat": "13.0827",
+    "lng": "80.2707",
+    "time": "00:00-24:00"
+  },
+
+  "district": {
+    "enabled": true,
+    "movieCodes": {
+      "English": "Mm5dpqTqJz",
+      "Tamil": "chjP5dFQh1"
+    },
+    "content_id": "176735",
+    "city_key": "chennai",
+    "lat": "13.0827",
+    "lng": "80.2707"
+  },
+
+  "booking_urls": [
+    "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=Mm5dpqTqJz&fromdate={date}",
+    "https://www.pvrcinemas.com/"
+  ]
+}

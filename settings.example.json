@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy this file to settings.json (which git ignores) and fill it in. See README > Settings.",
+
+  "your_name": "",
+
+  "notify": {
+    "ntfy_server": "https://ntfy.sh",
+    "ntfy_topic": "",
+    "desktop": true,
+    "say_aloud": true,
+    "open_browser_on_open": true,
+    "custom_webhook": ""
+  }
+}

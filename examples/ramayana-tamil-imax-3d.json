@@ -1,0 +1,38 @@
+{
+  "movie_name": "RAMAYANA",
+  "label": "Tamil IMAX 3D",
+  "experience": "IMAX",
+  "format_keywords": ["imax", "3d"],
+  "language": "Tamil",
+  "target_dates": ["2026-11-22"],
+  "city": "Chennai",
+  "poll_seconds": 300,
+  "speak_text": "Ramayana Tamil IMAX 3D tickets are open. Book now.",
+
+  "theatres": {
+    "PVR Palazzo (Nexus Vijaya Mall)": ["palazzo"],
+    "INOX Phoenix (Velachery)": ["phoenix"]
+  },
+
+  "pvr": {
+    "enabled": true,
+    "mid": "35308",
+    "lat": "13.0827",
+    "lng": "80.2707",
+    "time": "00:00-24:00"
+  },
+
+  "district": {
+    "enabled": true,
+    "movieCode": "eu8~turj0f",
+    "content_id": "176276",
+    "city_key": "chennai",
+    "lat": "13.0827",
+    "lng": "80.2707"
+  },
+
+  "booking_urls": [
+    "https://www.district.in/movies/ramayana-movie-tickets-in-chennai-MV176276?frmtid=eu8~turj0f&fromdate={date}",
+    "https://www.pvrcinemas.com/moviesessions/RAMAYANA/35308"
+  ]
+}

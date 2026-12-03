@@ -1,0 +1,18 @@
+# Your personal settings (ntfy topic, name, alert toggles). Never commit.
+settings.json
+
+# Runtime state, logs and archives
+data/
+*.log
+*.log.1
+*.state.json
+*.tmp
+
+# Python / editors / macOS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,31 @@
+{
+  "movie_name": "THE ODYSSEY",
+  "label": "IMAX",
+  "experience": "IMAX",
+  "format_keywords": ["imax"],
+  "target_dates": ["2026-08-01"],
+  "city": "Chennai",
+  "poll_seconds": 300,
+  "speak_text": "The Odyssey IMAX tickets are open. Book now.",
+
+  "pvr": {
+    "enabled": true,
+    "mid": "35098",
+    "lat": "13.0827",
+    "lng": "80.2707"
+  },
+
+  "district": {
+    "enabled": true,
+    "movieCode": "y7eznlxn5y",
+    "content_id": "187151",
+    "city_key": "chennai",
+    "lat": "13.0827",
+    "lng": "80.2707"
+  },
+
+  "booking_urls": [
+    "https://www.district.in/movies/the-odyssey-movie-tickets-in-chennai-MV187151?frmtid=y7eznlxn5y&fromdate={date}",
+    "https://www.pvrcinemas.com/"
+  ]
+}
